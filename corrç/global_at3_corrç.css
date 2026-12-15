@@ -1,0 +1,18 @@
+/* :root{
+   --cor-primaria: 
+}
+@import url(); */
+.container{
+   display: flex;
+   flex-direction: column;
+   width: 500px;
+   height: 1000px;
+   justify-content: center;
+   align-items: center;
+   margin: 50px; 
+}
+.divInterna {
+   width: 500px;
+   background-color: azure;
+   
+}
